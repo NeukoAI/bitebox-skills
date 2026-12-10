@@ -53,3 +53,7 @@ Then just ask for what you want ("plan a 3-minute interactive heist on Bitebox",
 Everything was checked against the live Bitebox platform on 2026-12-10. Bitebox ships new nodes and models often, so the skills tell the agent to trust what the platform says today over what's written here. The model cards in `core/bitebox-creator/cards/` label every claim by how well it's backed (measured on our test bench, seen in production, stated by the tile, or reported by others).
 
 None of these skills has been run end to end on a new piece yet. Treat them as a strong starting point, and send fixes.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

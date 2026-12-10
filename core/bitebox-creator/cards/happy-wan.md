@@ -42,7 +42,7 @@ One named speaker, one quoted line, "Exactly one line, said once.", inside the f
 
 ## Known weaknesses
 
-Big mid-air and tumbling motion loses pose; lost motion and physics comparisons 25% to 75% (measured, vendor-run). Identity drift in the last ~10 s of 45 s takes and after cuts or hard light changes (reported). Lines swapped between characters and voice timbre crossing past ~25 s in multi-speaker clips (reported). Audio refs re-performed, not pasted; 0.28 loudness correlation to source (measured). Occasional dropped word or clipped line ending (measured, single takes). Loudness varies from about -25 to -13 LUFS, with peaks over 0 dBFS (measured). Unrequested extras and props given to the wrong character (reported). Unasked-for music when audio is unprompted (reported). Small on-screen text garbles (reported). No seed, so reruns and upscales are new draws (reported, Alibaba). 2D anime drifting toward 3D or realism (reported risk; untested on NEUKO's account). Every weakness above: not yet observed on our account.
+Big mid-air and tumbling motion loses pose; lost most motion and physics comparisons (vendor-run). Identity drift in the last ~10 s of 45 s takes and after cuts or hard light changes (reported). Lines swapped between characters and voice timbre crossing past ~25 s in multi-speaker clips (reported). Audio refs re-performed, not pasted; 0.28 loudness correlation to source (measured). Occasional dropped word or clipped line ending (measured, single takes). Loudness varies from about -25 to -13 LUFS, with peaks over 0 dBFS (measured). Unrequested extras and props given to the wrong character (reported). Unasked-for music when audio is unprompted (reported). Small on-screen text garbles (reported). No seed, so reruns and upscales are new draws (reported, Alibaba). 2D anime drifting toward 3D or realism (reported risk; untested on NEUKO's account). Every weakness above: not yet observed on our account.
 
 ## Working around it
 
@@ -62,6 +62,6 @@ All at 480p, 5-12 s, changing one variable each. Log results to the journal as o
 
 - Identity from a reference portrait held well, including in a shouting scene.
 - Long takes drift: a 20 s text-only take turned part of a hallway into a café counter. Make 8 to 15 s scenes; keep long continuous takes for low-action dialogue.
-- Without an exclusion line, an unrequested audience appeared in 6 of 11 takes. Describe the empty space positively ("the stands are empty") and bench whether an exclusion line works better here.
+- Without an exclusion line, an unrequested audience often appeared. Describe the empty space positively ("the stands are empty") and bench whether an exclusion line works better here.
 - Uploaded voice reads are re-voiced: they steer the voice but do not fix it or its timing.
 - Anime: one full-body three-quarter-front image per character on a plain background, plus one empty location image, worked for a creator's short film. Re-map every "Image N" if the wiring order changes.

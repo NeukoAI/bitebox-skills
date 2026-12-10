@@ -2,7 +2,7 @@
 
 Last checked 2026-12-10 (H3 Max research and live tile check added at the end). Evidence labels are defined in `references/models.md`. The tile's own rules outrank this card.
 
-This family has the most counted evidence on this platform. **Measured** claims come from the team's test bench (October 2026), run on `h3-max-reference` at 768P and 5 seconds. **Observed** claims come from production, mostly on base H3. Check that a claim carries over before relying on it for another tier.
+**Measured** claims come from the team's own test runs on `h3-max-reference`. **Observed** claims come from production, mostly on base H3. Check that a claim carries over before relying on it for another tier.
 
 ## Prompt format (observed, with reported support)
 
@@ -52,7 +52,7 @@ Audio: wrench clicks, a roller door rattling, boots on concrete. Nobody speaks.
 
 - Write a timeline and name the speaker by reference: `0 to 2 seconds: the man from Image 3 says one line, once: "Seems like a setup." His mouth moves only on those words. 2 to 5 seconds: nobody speaks.` Then say every other visible character keeps their lips pressed together.
 - End with an audio sentence: `Audio: one <voice> says "<line>" once, in the first two seconds. After that there is no voice at all: only <room sound>. No other speech, no narration, no murmuring.`
-- Measured: a line timed "0 to 3 seconds" starts at about 3.4 to 4.1 s. Leave room.
+- Measured: a timed line starts later than its window says. Leave room.
 - A 5-second clip at 480P is enough to check lip sync. A 14-word line fills a 5-second clip.
 - Audit every talking take by frames.
 
@@ -68,7 +68,7 @@ Audio: wrench clicks, a roller door rattling, boots on concrete. Nobody speaks.
 
 ## Working around it
 
-- Plan several takes for hard shots. In labelled tests, 7 of 9 scenes had a usable take within 3.
+- Plan several takes for hard shots.
 - Keep the physical result of an action off screen: cut on the action and show the result in a new shot.
 - Keep brands and text out of frame.
 

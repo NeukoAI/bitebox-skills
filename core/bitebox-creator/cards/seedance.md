@@ -43,7 +43,7 @@ audio: wrench clicks, a roller door rattling, boots on concrete. no music.
 
 ## Dialogue
 
-- Tile (2.5 reference): name the one speaker, quote the line, and add "within the first two seconds" and "only <speaker> moves their mouth". In the audit, 7 of 9 clips then said the line once and correctly.
+- Tile (2.5 reference): name the one speaker, quote the line, and add "within the first two seconds" and "only <speaker> moves their mouth". Most clips then said the line once and correctly.
 - Tile: check by frames. It sometimes voices a line with no mouth moving, and mispronounces uncommon words.
 - Observed: the shot cuts the instant a line ends. Write the silence after the line as its own numbered shot.
 - Observed: volume words produce shouting. Describe the voice: low, dry, quick.
