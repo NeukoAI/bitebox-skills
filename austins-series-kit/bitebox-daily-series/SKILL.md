@@ -11,10 +11,10 @@ Call the Skill tool with `bitebox-creator` before step 1 and keep its steps, gat
 
 ## Steps
 
-1. **Load the show.** Open `references/series.md` and read it through. If the show has no writer's bible yet, build one first from `references/series-worksheets.md`, and stop for the person to approve it. For a battle-anime or shonen-style show, also call the Skill tool with `shonen-serial`.
+1. **Load the show.** Open `references/series.md` and read it through. If the show has no writer's bible yet, build one first from `references/series-worksheets.md`, and stop for the person to approve it. For a battle-anime or shonen-style show, also call the Skill tool with `shonen-serial`. For any anime-styled show, call the Skill tool with `serial-scripting` before writing the script: it sets the house register, write order and script checklist.
    Done when you can state the canonical state this episode starts from, the open hooks due now, and the result of the last vote.
-2. **Make the episode.** Run `bitebox-creator` steps 0 to 9, with the series rules from `series.md` at each step: write the last beat and cliffhanger first, one fork that is the vote, both vote payoffs land on the same final image.
-   Done when the episode passes the episode tests in `series.md` and Gates A to C in `bitebox-creator`.
+2. **Make the episode.** Run `bitebox-creator` steps 0 to 9, with the series rules from `series.md` at each step: write the last beat and cliffhanger first, one fork that is the vote, both vote payoffs land on the same final image. Write and audit the script with `serial-scripting`.
+   Done when the script passes the `serial-scripting` checklist, the episode passes the episode tests in `series.md` and Gates A to C in `bitebox-creator`.
 3. **After publish.** Run "After publish" under "The daily routine" in `series.md`: ledger, choice ledger, open hooks, change log, manifest.
    Done when the ledger says what is now true and a later session could write tomorrow's episode from the files alone.
 

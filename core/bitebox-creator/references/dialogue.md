@@ -77,11 +77,20 @@ The second version is a third of the length. Nobody names a feeling or mentions 
 
 ## Narration and voice-over
 
-Use a narrator only when the form has one: a fairy tale, a documentary, a diary. A narrator never describes what the picture already shows and never explains what a character feels. If narration is doing the job of a missing clip, write the clip.
+Use a narrator only when the form has one: a fairy tale, a documentary, a diary, a retrospective hero telling his own story. A narrator never describes what the picture already shows and never explains what a character feels. If narration is doing the job of a missing clip, write the clip.
+
+- **Write narration last.** Draft the piece without it, then add only the lines that carry hidden knowledge, irony against the picture, or the hook. If the piece plays the same without a line, cut it.
+- **Never in the first 3 seconds**, never over a choice hold, never inside a fight.
+- **Cooler than the image.** The narrator's delivery doesn't rise with the action.
+- **Fair play.** A narrator may leave things out. He never states anything false and never voices surprise he didn't feel.
 
 Serials have one more form: **first-person inner monologue**, used only for hidden knowledge or a decision. "They have no idea what I learned in that cave." It lets the audience in on a secret before the other characters, which is what makes the later payoff land. It never narrates what the face already shows.
 
-Phones, recordings and memories carry off-screen voice (VO).
+An **in-world announcer** (a PA, a commentator) gets one line at most per piece: a rule, a time, a score, or warm menace against the picture. Give it a speaker icon and its own caption look.
+
+Phones, recordings and memories carry off-screen voice (VO). **Off-mouth lines are also the cheapest fix for lip sync**: put long or key lines on a voice from off screen, a back to camera, or the listener's face, and keep on-camera lines to 2 to 8 words.
+
+For a daily anime series, the `serial-scripting` skill sets the full house rules.
 
 ## Sound-off viewing
 
