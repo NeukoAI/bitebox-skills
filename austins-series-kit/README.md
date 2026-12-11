@@ -6,6 +6,7 @@ These are the skills I'm using to build **Break Free**, my daily interactive ani
 |---|---|
 | [`bitebox-daily-series`](bitebox-daily-series/) | The series loop around `bitebox-creator`: writer's bible, canon ledger, episode boundaries, the vote, the daily routine, bench probes before the pilot |
 | [`shonen-serial`](shonen-serial/) | Shonen structure for daily episodes: three goal clocks, arc rotation, episode shape, cast roles, powers with costs, where each kind of vote sits |
+| [`serial-scripting`](serial-scripting/) | Our point of view on writing each episode: write order, blunt-about-stakes register, lines for animated mouths, narrator and announcer rules, cut density, one planned pause, captions, and a do/don't checklist to audit every script |
 | [`castless-plate`](castless-plate/) | Blender grey-box plates and storyboard panel pages as camera guides for HappyWan. **Experimental and untested by us**: run its probes before you rely on it |
 
 ## What's specific to Break Free

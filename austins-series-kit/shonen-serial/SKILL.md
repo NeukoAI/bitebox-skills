@@ -5,7 +5,7 @@ description: Shonen story engine for a daily interactive battle-anime series on 
 
 # Shonen engine for daily episodes
 
-Use this when the series is battle anime, or borrows its structure. Pair it with `bitebox-daily-series` for the series loop and `bitebox-creator` for the craft of each episode. It distills a study of shonen anime craft for microdramas done for Break Free (2026-12-10). Most beat sheets, the choice map and the cadence below are design synthesis from that report, labelled **Reported (synthesis)**. Treat them as hypotheses to test with vote data, the same way Jump treated a new series.
+Use this when the series is battle anime, or borrows its structure. Pair it with `bitebox-daily-series` for the series loop, `serial-scripting` for how each episode's script is written, and `bitebox-creator` for the craft of each episode. It distills a study of shonen anime craft for microdramas done for Break Free (2026-12-10). Most beat sheets, the choice map and the cadence below are design synthesis from that report, labelled **Reported (synthesis)**. Treat them as hypotheses to test with vote data, the same way Jump treated a new series.
 
 Use the touchstones (Afro Samurai, Cowboy Bebop, Jujutsu Kaisen, Chainsaw Man) for structure and tone. Never copy a character, design, power or line.
 
