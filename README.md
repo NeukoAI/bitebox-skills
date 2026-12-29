@@ -24,7 +24,7 @@ You need three things:
 
 1. **An AI agent that reads skills.** Claude Code, the Claude apps, Codex, Cursor and others all work.
 2. **The Bitebox MCP server** connected to that agent. The agent reads Bitebox's live tools and model catalog from it every session.
-3. **`ffmpeg`** on your machine, for checking frames and trimming clips.
+3. **`ffmpeg`** on your machine, for checking frames and trimming clips. An agent that can watch and listen to video will judge its own cuts far better.
 
 Then install:
 
@@ -45,7 +45,7 @@ For Codex, copy into `~/.agents/skills/` instead. In the Claude apps, zip the sk
 |---|---|
 | [`bitebox-director`](core/bitebox-director/) | Directs an interactive film end to end with Muse Video 2: script, choices that leave a mark, reference sheets, clips, cut and preview |
 
-It is one short file on purpose. It is new and has not yet been run end to end on a finished episode.
+It is one short file on purpose. It is new. It has been run from idea to a playable preview once, and it changes as we learn.
 
 ### Archive
 

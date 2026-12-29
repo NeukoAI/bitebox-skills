@@ -83,8 +83,9 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - **Attach the speaker's voice sample** to every clip they talk in: "Ines from @Image1 speaks with the voice of @Audio1 and says, ..." Leave out words that describe the voice, since the model follows those over the sample. If a voice drifts, retake the clip before thinking about dubbing.
 - **Say "no music"** and add score in the edit, so it runs across cuts.
 - **About 10 seconds is the best length.** Emotion plays best as one unbroken take on a face. Speed plays best as two to four shots inside one clip, written as "Cut to...".
-- **Restate what changed** in each clip: the wound, the wet coat, the phone in her left hand. The model forgets between clips.
+- **Restate what changed** in each clip: the wound, the wet coat, the gloves, the phone in her left hand. The model forgets between clips. Where two paths rejoin, settle every prop in the last clip before they meet.
 - **Say whose hand it is.** An unowned action can go to the wrong person.
+- **Turn phone screens away from camera.** A screen we can read gets invented words on it.
 - **Describe what is there.** Naming what you do not want tends to put it on screen.
 
 **Settings that catch people out**
@@ -108,11 +109,13 @@ Pick the hardest scene for the proof clip: two people, a line each, the key prop
 
 Assemble on Bitebox with the live tools (`workspace_context` first). Trim every clip to its best seconds; cut on a look or a movement. Captions and buttons go on in Bitebox, never inside the video. Balance voices before adding music.
 
-Play every path start to finish as a viewer. Then the cold viewer watches. Fix what they trip on, send the preview.
+Join the clips between two choices into one video file, so the only seam the player has to cross is a choice. Lay one continuous quiet room sound under each scene, or the background jumps at every cut. Keep a sound that repeats, such as a ringtone, the same from clip to clip. A missing action can often be fixed with a few seconds of silent insert over the original sound, for less than a retake.
+
+**Watch and listen.** Play every path start to finish with the sound on. Frames and a transcript cannot tell you that a ringtone is painful or that the rain vanishes at a cut. If you cannot take in video and audio yourself, send the finished cut to a model that can, and say which of you judged what. Then the cold viewer watches. Fix what they trip on, send the preview.
 
 ## The cold viewer
 
-You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only frames and transcript from the finished paths. No bible, no intentions, no scores. Ask:
+You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only the finished paths, with sound if it can hear. No bible, no intentions, no scores. Ask:
 
 1. Who is this and what do they want?
 2. What did you think would happen next, and when did you stop caring?
