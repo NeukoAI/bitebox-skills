@@ -38,6 +38,10 @@ When offered, use `story_help({topic})` for the relevant task. Choose `first-sto
 
 If asked to report a problem, draft a short note in chat. Identify a bug, missing feature or confusing instruction. Include the goal, workflow, tool, error code, impact and workaround. Omit personal data, identifiers, links and story content. Never submit a report or claim it was sent.
 
+## Explore in chat
+
+When available, the host can show a project picker, simulated paths, credit comparisons and private review links. Always summarize the result in text and include the returned owner link for playback or approval. A path is a simulation. Flag incomplete paths and expired prices. Treat a selected project or timing suggestion as a request to inspect only. Recheck the target and revision before proposing changes. Opening an approval screen grants no permission to spend or publish.
+
 ## Choose the workflow
 
 Read the linked recipe before the corresponding action. Use only tools actually offered for this profile. If a step is unavailable, explain the specific limit and continue independent work.
