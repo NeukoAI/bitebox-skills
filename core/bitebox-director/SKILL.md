@@ -42,7 +42,11 @@ Someone wants something badly, and something is in the way, on screen, now. Then
 
 Show the problem as an event. "She changes the sheets at 3 a.m." beats "I have night sweats."
 
-Default shape: 60 to 120 seconds per path, two or three people on screen who matter, two or three places. A first episode can run longer when it has a world to set up. Dialogue is short and says the thing: people in this format announce what they want, what they know and what they will do. Read every line aloud.
+Default shape: 60 to 120 seconds per path, two or three people on screen who matter, two or three places. A first episode can run longer when it has a world to set up.
+
+**Dialogue.** Keep the scene moving. Let people take different amounts of time to say what they mean. What does each person want from the other, and what would they hate to admit? Let a word, a look or a misunderstanding change what comes next. People with a history can leave things unsaid. Give the viewer enough to follow the choice.
+
+**Read the whole exchange aloud.** Listen for places where everyone falls into the same rhythm or a reply could have been written before the other person spoke. Let each character sound like themselves, even when they speak differently in private. Keep a stumble or a correction when it reveals something. If a path runs long, cut repeated information first.
 
 **The choice.** This is what Bitebox has that a linear show does not, and it is where most interactive shows let people down: the paths rejoin in seconds and nothing was different.
 
