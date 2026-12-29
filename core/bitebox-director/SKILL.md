@@ -18,7 +18,7 @@ The user signs off three times. Work freely between them, and never spend credit
 | | The user sees | They are deciding |
 |---|---|---|
 | 1. Script | First the synopsis. Once they say yes to it, the whole script, every path | Is this a story worth making? |
-| 2. Reference sheets | One sheet per character, setting and key object, in the chosen style | Is this the world? |
+| 2. Reference sheets | One sheet per character, setting and key object, in the chosen style, plus a voice sample for each main speaker | Is this the world? |
 | 3. Muse Video 2 | One finished proof clip from the hardest scene, plus the quoted price of the rest | Do we shoot it? |
 
 After the third yes, make the whole piece without stopping, then send the playable preview. Publishing is always the user's click.
@@ -56,10 +56,13 @@ After the synopsis is approved, write the script as scenes: place, who, what hap
 
 ## 2. Reference sheets
 
+**Cast first, in words.** Before making any sheet, tell the user each lead's age, look and background, and why, in a line or two each. Vertical drama leads are usually in their 20s to early 30s and striking to look at; go another way only when the story or the user asks for it. Say which choices are taste and which have evidence.
+
 Make sheets only for what comes back in more than one clip. One-off people and places can stay as words.
 
 - **Character:** one image, plain background, same person from the front, three-quarter, side and back, plus a face close-up, in the outfit they wear. Give them one or two things you could spot from across a room. A second outfit is a second sheet.
 - **Setting:** the empty place, wide, in its story light, and a second angle if we shoot both ways. For a place we use a lot, generate a slow silent look around it and pull stills from that.
+- **Voice:** one clean 10 to 12 second sample per character who speaks in more than one clip, made with a text-to-speech tile, in character but with none of the script's lines. Offer two options each and let the user pick by ear.
 - **Object:** only if the plot turns on it. Front, side, back, and someone's hand for scale.
 
 Every sheet is made in the final style, since the model copies the style of what it is shown. It also copies mistakes: one grey hair on the sheet is grey hair in every shot. Look at each at full size before showing it. Rough and right beats polished and wrong.
@@ -77,6 +80,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - **Style line first**, the same words in every clip of the piece.
 - **Name each reference once by its job** ("Mara from @Image1"), then use the name. Attach the same sheets to every clip that needs them. As few as the scene needs.
 - **Dialogue in quotes with the speaker named**, one person talking at a time. Say how it is said ("quietly", "almost laughing"). If nobody talks, write "No one speaks."
+- **Attach the speaker's voice sample** to every clip they talk in: "Ines from @Image1 speaks with the voice of @Audio1 and says, ..." Leave out words that describe the voice, since the model follows those over the sample. If a voice drifts, retake the clip before thinking about dubbing.
 - **Say "no music"** and add score in the edit, so it runs across cuts.
 - **About 10 seconds is the best length.** Emotion plays best as one unbroken take on a face. Speed plays best as two to four shots inside one clip, written as "Cut to...".
 - **Restate what changed** in each clip: the wound, the wet coat, the phone in her left hand. The model forgets between clips.
