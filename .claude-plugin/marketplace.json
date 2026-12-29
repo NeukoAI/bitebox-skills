@@ -1,0 +1,13 @@
+{
+  "name": "bitebox-plugins",
+  "description": "Build, play, revise and prepare interactive films for publishing in your Bitebox account.",
+  "owner": {
+    "name": "NEUKO"
+  },
+  "plugins": [
+    {
+      "name": "bitebox",
+      "source": "./plugins/bitebox"
+    }
+  ]
+}

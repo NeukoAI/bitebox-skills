@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bitebox": {
+      "type": "http",
+      "url": "https://mcp.bitebox.gg/api/mcp?profile=codex"
+    }
+  }
+}

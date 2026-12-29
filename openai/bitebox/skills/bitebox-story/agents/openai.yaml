@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bitebox"
+  short_description: "Create, play and revise interactive films"
+  default_prompt: "Use $bitebox-story to open my draft and show where each decision leads."

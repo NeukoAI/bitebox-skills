@@ -1,0 +1,9 @@
+{
+  "name": "bitebox",
+  "description": "Build, play, revise and prepare interactive films for publishing in your Bitebox account.",
+  "version": "0.4.1",
+  "author": {
+    "name": "NEUKO"
+  },
+  "privacyPolicyUrl": "https://bitebox.gg/privacy"
+}
