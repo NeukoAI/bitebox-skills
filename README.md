@@ -4,13 +4,17 @@
 
 **Agent skills for writing, directing and producing interactive video on [Bitebox](https://bitebox.gg).**
 
-Built by NEUKO. Open source, MIT licensed.
+Built by NEUKO. The standalone skills are MIT licensed. The plugin packages in `plugins/` and `openai/` use the [Bitebox terms](https://bitebox.gg/terms).
 
 [Get started](#get-started) · [The skill](#the-skill) · [Follow the production](#follow-the-production)
 
 </div>
 
 ---
+
+## Install the Bitebox plugin
+
+[Claude Code and Codex installation instructions](PLUGIN.md) include the Bitebox connection and the interactive film skill. Sign in with your own account and choose which projects to share. The standalone director skill below remains available separately.
 
 ## What this is
 
