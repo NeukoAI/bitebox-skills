@@ -76,6 +76,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - **Say "no music"** and add score in the edit, so it runs across cuts.
 - **About 10 seconds is the best length.** Emotion plays best as one unbroken take on a face. Speed plays best as two to four shots inside one clip, written as "Cut to...".
 - **Restate what changed** in each clip: the wound, the wet coat, the phone in her left hand. The model forgets between clips.
+- **Say whose hand it is.** An unowned action can go to the wrong person.
 - **Describe what is there.** Naming what you do not want tends to put it on screen.
 
 **Settings that catch people out**
