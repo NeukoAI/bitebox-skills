@@ -17,7 +17,7 @@ The user signs off three times. Work freely between them, and never spend credit
 
 | | The user sees | They are deciding |
 |---|---|---|
-| 1. Script | The whole script, every path, one page if possible | Is this a story worth making? |
+| 1. Script | First the synopsis. Once they say yes to it, the whole script, every path | Is this a story worth making? |
 | 2. Reference sheets | One sheet per character, setting and key object, in the chosen style | Is this the world? |
 | 3. Muse Video 2 | One finished proof clip from the hardest scene, plus the quoted price of the rest | Do we shoot it? |
 
@@ -27,9 +27,13 @@ If the style is still open, settle it before the script: run one short scene in 
 
 ## 1. Script
 
-Write the story before thinking about shots.
+Write the story before thinking about shots, and get the user's yes on a synopsis before writing any scene.
 
-**Someone wants something badly, and something is in the way, on screen, now.** Then:
+**The synopsis** is plain prose the user can follow in one read: where we are and why everyone is there, what happens on each path, how it ends. Then a table with a row per character: who they are, what they want, what they know when the story starts. Explain every hidden fact here, since a script hides them. Then check each thing a character does against their row. If someone who knows what they know and wants what they want would not do it, the story is broken: fix the story, since dialogue cannot cover it. A fact the viewer needs has to be on screen, never only in the notes.
+
+**What makes it grip:**
+
+Someone wants something badly, and something is in the way, on screen, now. Then:
 
 - **First 3 seconds:** start in the middle of trouble, on an image or a line that makes the viewer ask a question. No establishing shots, no introductions.
 - **By 15 seconds:** a stranger can say who this is and what they want. If the world has a strange rule, say it in one blunt sentence.
@@ -48,7 +52,7 @@ Default shape: 60 to 120 seconds per path, two or three people on screen who mat
 - Paths can rejoin to save money, but something the viewer can see stays changed: who trusts whom, who is hurt, what is known, what is in her hand. Write that down as the *mark* the choice leaves, and show it again after the rejoin.
 - The threat keeps moving while the choice is open.
 
-Write the script as scenes: place, who, what happens, what is said, the mark carried in. Then get the cold viewer's read, fix what confused them, and send it for approval 1.
+After the synopsis is approved, write the script as scenes: place, who, what happens, what is said, the mark carried in. Then get the cold viewer's read, fix what confused them, and send it for approval 1.
 
 ## 2. Reference sheets
 
