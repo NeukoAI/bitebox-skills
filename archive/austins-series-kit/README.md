@@ -24,4 +24,4 @@ What's not here: the Break Free bible, cast and look themselves, and NEUKO's int
 
 ## Install
 
-Each skill needs `bitebox-creator` from `core/`. See the [main README](../README.md).
+Each skill needs `bitebox-creator` from this archive. See the [main README](../../README.md).
