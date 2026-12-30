@@ -103,7 +103,9 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - Weak: fast bodies in contact, one clip that hops between many places, small background text, a prop left alone for a while. Imply the hit, cut around it, or pick another moment.
 - A painted or drawn look can slide into photorealism. State the medium first and plainly ("hand-drawn 2D animation"), leave out the word "cinematic", and use references in that style.
 
-**Retakes.** Takes vary, so the first retry is the same prompt again. If two takes miss the same way, the prompt or the sheet is wrong: simplify it, change one thing. If three miss, rewrite the scene. Do not add rules to a prompt to patch a bad take.
+**Production economy.** Before generating, check what you can reuse, trim, reframe or cover with an insert. Shoot a complete exchange together when the model can carry the performances. Preserve good parts of imperfect takes and repair the smallest distracting flaw first. Spend more when viewers will notice the improvement.
+
+**Retakes.** If a new take is needed, try the same prompt once. If two takes miss the same way, simplify the prompt or sheet and change one thing. If three miss, revisit the scene. Keep the approved story intact.
 
 **Judge the clip on these only:** Do I believe it? Is it the same person and place? Did the story beat land? Is every line said by the right mouth? A flaw nobody would notice on a phone at full speed is not a flaw.
 
@@ -131,5 +133,7 @@ You know the story, so you cannot tell whether it is clear. Twice per piece, aft
 Fix what it did not understand. Its taste is not an order; the user's is.
 
 ## The log
+
+Record generated seconds, unique seconds retained, total cost and why each retake was needed. Count shared footage once. Separate experiments from production and label estimates. Measure cost per approved finished minute.
 
 Keep `LOG.md` next to the work, one line per lesson: what we tried, what came back, what we do now. Read it before starting. When the same lesson shows up twice, change this skill and delete the line. Take a rule out for every rule put in, so this stays short enough to hold in your head.
