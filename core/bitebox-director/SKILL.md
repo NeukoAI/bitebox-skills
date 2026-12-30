@@ -92,6 +92,8 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - **Turn phone screens away from camera.** A screen we can read gets invented words on it.
 - **Describe what is there.** Naming what you do not want tends to put it on screen.
 
+**Eyelines in conversation.** Establish both actors together at a moment of eye contact. Use that frame as the spatial reference for coverage. Keep the camera on one side of their axis, match seated eye heights and give each actor a specific target in the other actor’s face. Direct when they look away, why, and when they reconnect. If they move, show the new positions before cutting closer.
+
 **Settings that catch people out**
 - Set `aspect_ratio` to 9:16 yourself. Output is 720p, 4 to 30 seconds, always with sound.
 - **Continue an action** from the last clean frame of the approved take. Check hands, props, gaze and movement before using it as the next first frame. For a new angle, location or time, return to the original cast and location references. First frames and reference images currently exclude each other. If first-frame mode cannot take voice samples, use a silent action insert under existing sound or cut to a referenced speaker.
@@ -116,6 +118,8 @@ Pick the hardest scene for the proof clip: two people, a line each, the key prop
 Assemble on Bitebox with the live tools (`workspace_context` first). Trim every clip to its best seconds; cut on a look or a movement. Captions and buttons go on in Bitebox, never inside the video. Balance voices before adding music.
 
 Join the clips between choices into one file so the player crosses a seam only at a choice. A short silent insert over the original sound can repair a missing action.
+
+**Required eyeline check.** Watch each exchange muted, including the reverse angle and the cut into each branch. Can you tell who is looking at whom? Opposite screen directions alone can still look like two people staring past each other. Check gaze height and timing against the two-shot. Keep intentional breaks. Cover a miss with an existing reaction, two-shot or motivated insert over the good dialogue. Regenerate only the uncovered beat and recheck both joins before picture lock.
 
 **Keep the room audible.** Carry one quiet ambience per location through cuts and across branches. Preserve pauses, intentional effects and recurring sounds. Listen for changes in background level, vocal distance and loudness.
 
