@@ -84,7 +84,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - **Style line first**, the same words in every clip of the piece.
 - **Name each reference once by its job** ("Mara from @Image1"), then use the name. Attach the same sheets to every clip that needs them. As few as the scene needs.
 - **Dialogue in quotes with the speaker named**, one person talking at a time. Say how it is said ("quietly", "almost laughing"). If nobody talks, write "No one speaks."
-- **Attach the speaker's voice sample** to every clip they talk in: "Ines from @Image1 speaks with the voice of @Audio1 and says, ..." Leave out words that describe the voice, since the model follows those over the sample. If a voice drifts, retake the clip before thinking about dubbing.
+- **Keep each voice recognizable.** Save one approved sample and its voice ID per principal. Generate speech in the scene with that sample wherever supported ("Ines from @Image1 speaks with the voice of @Audio1"). Describe delivery and leave voice quality to the sample. Listen against both the sample and the neighboring clips. If the voice drifts, keep the original track and try converting only the affected speech to the approved voice before reshooting. Check timing and room sound before using the repair.
 - **Say "no music"** and add score in the edit, so it runs across cuts.
 - **About 10 seconds is the best length.** Emotion plays best as one unbroken take on a face. Speed plays best as two to four shots inside one clip, written as "Cut to...".
 - **Restate what changed** in each clip: the wound, the wet coat, the gloves, the phone in her left hand. The model forgets between clips. Where two paths rejoin, settle every prop in the last clip before they meet.
@@ -94,8 +94,8 @@ Read the live tile with `generate_models` first and quote every run with `genera
 
 **Settings that catch people out**
 - Set `aspect_ratio` to 9:16 yourself. Output is 720p, 4 to 30 seconds, always with sound.
-- A first frame and reference images cannot go in the same run. Use references by default. To open on a certain image, attach it and write "Opens on @Image3." Use a first frame when one exact composition matters more than anything.
-- Continuing a clip charges for the old seconds too. A hard cut to a new clip with the same sheets is cheaper, so make that the default.
+- **Continue an action** from the last clean frame of the approved take. Check hands, props, gaze and movement before using it as the next first frame. For a new angle, location or time, return to the original cast and location references. First frames and reference images currently exclude each other. If first-frame mode cannot take voice samples, use a silent action insert under existing sound or cut to a referenced speaker.
+- **Share the opening.** Shoot and approve it once through the choice. Start every consequence from that same physical state, with matching positions, clothing, props and light. Generate only what differs. Extending video also bills the input seconds.
 - Keep faces and key action out of the bottom quarter, where the choice buttons sit.
 
 **What it is good and bad at**
@@ -113,9 +113,11 @@ Pick the hardest scene for the proof clip: two people, a line each, the key prop
 
 Assemble on Bitebox with the live tools (`workspace_context` first). Trim every clip to its best seconds; cut on a look or a movement. Captions and buttons go on in Bitebox, never inside the video. Balance voices before adding music.
 
-Join the clips between two choices into one video file, so the only seam the player has to cross is a choice. Lay one continuous quiet room sound under each scene, or the background jumps at every cut. Keep a sound that repeats, such as a ringtone, the same from clip to clip. A missing action can often be fixed with a few seconds of silent insert over the original sound, for less than a retake.
+Join the clips between choices into one file so the player crosses a seam only at a choice. A short silent insert over the original sound can repair a missing action.
 
-**Watch and listen.** Play every path start to finish with the sound on. Frames and a transcript cannot tell you that a ringtone is painful or that the rain vanishes at a cut. If you cannot take in video and audio yourself, send the finished cut to a model that can, and say which of you judged what. Then the cold viewer watches. Fix what they trip on, send the preview.
+**Keep the room audible.** Carry one quiet ambience per location through cuts and across branches. Preserve pauses, intentional effects and recurring sounds. Listen for changes in background level, vocal distance and loudness.
+
+**Review the assembled cut three times.** Listen without picture for voice identity, delivery and sound continuity. Watch muted for movement, physical logic and distracting artifacts. Then play every path at normal speed with sound, checking lip sync and each choice transition. Repair the smallest distracting section and recheck the affected paths. If you cannot hear or watch the full cut, get a reviewer who can and report what each of you checked. Then run the cold viewer check, fix what they trip on and send the preview.
 
 ## The cold viewer
 
