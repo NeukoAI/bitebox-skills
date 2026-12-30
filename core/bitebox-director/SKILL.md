@@ -119,22 +119,22 @@ Assemble on Bitebox with the live tools (`workspace_context` first). Trim every 
 
 Join the clips between choices into one file so the player crosses a seam only at a choice. A short silent insert over the original sound can repair a missing action.
 
-**Required eyeline check.** Watch each exchange muted, including the reverse angle and the cut into each branch. Can you tell who is looking at whom? Opposite screen directions alone can still look like two people staring past each other. Check gaze height and timing against the two-shot. Keep intentional breaks. Cover a miss with an existing reaction, two-shot or motivated insert over the good dialogue. Regenerate only the uncovered beat and recheck both joins before picture lock.
+**Continuity before picture lock.** Watch every exchange muted through the choice and into each ending. Use the two-shot to place people, props and exits. Match screen side, distance, gaze height, target and timing on the reverse. Keep deliberate looks away. Track faces, clothing and background roles across cuts. Step through physical contact and reveals to catch broken anatomy, hands passing through objects or impossible motion. Check the frames on both sides of every edit for flashes, duplicates and missing action.
 
 **Keep the room audible.** Carry one quiet ambience per location through cuts and across branches. Preserve pauses, intentional effects and recurring sounds. Listen for changes in background level, vocal distance and loudness.
 
-**Review the assembled cut three times.** Listen without picture for voice identity, delivery and sound continuity. Watch muted for movement, physical logic and distracting artifacts. Then play every path at normal speed with sound, checking lip sync and each choice transition. Repair the smallest distracting section and recheck the affected paths. If you cannot hear or watch the full cut, get a reviewer who can and report what each of you checked. Then run the cold viewer check, fix what they trip on and send the preview.
+**Check the actual export.** Listen without picture for voice identity, performance and sound continuity. Watch muted as above. Play every path at normal speed with sound for lip sync, captions and choice transitions. Cover defects with existing reactions, two-shots, trims or inserts over good audio first. Preserve the story beat. Regenerate only the uncovered moment within the remaining budget. Recheck both joins and every affected path.
 
 ## The cold viewer
 
-You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only the finished paths, with sound if it can hear. No bible, no intentions, no scores. Ask:
+You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only the finished paths, with sound. No bible, no intentions, no scores. Ask:
 
 1. Who is this and what do they want?
 2. What did you think would happen next, and when did you stop caring?
 3. What were you choosing between, and did it matter?
 4. What looked or sounded wrong?
 
-Fix what it did not understand. Its taste is not an order; the user's is.
+**Before sending a preview**, have that independent viewer watch and hear every finished path, then check continuity and report the branch, time and visible or audible issue. Log coverage and unresolved doubts. Samples and technical checks alone cannot clear a cut. If full playback is unavailable, report the gap and hold sign-off. Fix confusing or distracting errors and have the viewer recheck affected paths. The user decides matters of taste.
 
 ## The log
 
