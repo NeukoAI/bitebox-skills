@@ -35,7 +35,7 @@ Write the story before thinking about shots, and get the user's yes on a synopsi
 
 Someone wants something badly, and something is in the way, on screen, now. Then:
 
-- **First 3 seconds:** start in the middle of trouble, on an image or a line that makes the viewer ask a question. No establishing shots, no introductions.
+- **Frame one:** start inside trouble a stranger can read on mute. By three seconds give them a question or suspicion. For a reversal, plant a visible clue early that rewards a second watch.
 - **By 15 seconds:** a stranger can say who this is and what they want. If the world has a strange rule, say it in one blunt sentence.
 - **Every 10 seconds or so:** something changes. A fact comes out, someone arrives, the price goes up.
 - **Last line:** opens a new question. An arrival, a reveal, or a decision cut off before we see it land.
@@ -64,12 +64,12 @@ After the synopsis is approved, write the script as scenes: place, who, what hap
 
 Make sheets only for what comes back in more than one clip. One-off people and places can stay as words.
 
-- **Character:** one image, plain background, same person from the front, three-quarter, side and back, plus a face close-up, in the outfit they wear. Give them one or two things you could spot from across a room. A second outfit is a second sheet.
+- **Character:** on one plain sheet show front, three-quarter, side, back and face close-up per outfit. Give leads distinctive silhouettes or contrasting wardrobe colors where appropriate. Add two expressions for demanding performances and hand or accessory details when the plot needs them.
 - **Setting:** the empty place, wide, in its story light, and a second angle if we shoot both ways. For a place we use a lot, generate a slow silent look around it and pull stills from that.
 - **Voice:** one clean 10 to 12 second sample per character who speaks in more than one clip, made with a text-to-speech tile, in character but with none of the script's lines. Offer two options each and let the user pick by ear.
 - **Object:** only if the plot turns on it. Front, side, back, and someone's hand for scale.
 
-Every sheet is made in the final style, since the model copies the style of what it is shown. It also copies mistakes: one grey hair on the sheet is grey hair in every shot. Look at each at full size before showing it. Rough and right beats polished and wrong.
+Make sheets in the final style. Check faces, clothing and details across views at full size. Tell the model to use character sheets for appearance and the setting for background and light.
 
 Everything is original: no real people, brands or existing shows, in sheets or prompts.
 
@@ -77,7 +77,9 @@ Everything is original: no real people, brands or existing shows, in sheets or p
 
 Read the live tile with `generate_models` first and quote every run with `generate_quote`. If the platform disagrees with this file, the platform wins; fix this file.
 
-**How to write a clip.** One paragraph a crew could shoot from, about 100 words, more only if it holds several shots:
+**Before each paid run**, follow the [playbook](references/generation-failure-playbook.md). Track critical props per branch. Run `scripts/check_prompt.py` on the clip plan, resolve flags and check the action against the approved story.
+
+**Write one shootable paragraph**, about 100 words unless it holds several shots.
 
 > [Style line.] The scene takes place in the hotel elevator from @Image2. Mara from @Image1 runs in and jabs the button. The doors are nearly shut when a wet hand slides between them. They open on an old doorman holding her raincoat. He says quietly, "You already went up." She looks at her own sleeve, then back at him, and the smile goes. Rain outside, elevator hum, no music.
 
@@ -109,7 +111,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 
 **Retakes.** If a new take is needed, try the same prompt once. If two takes miss the same way, simplify the prompt or sheet and change one thing. If three miss, revisit the scene. Keep the approved story intact.
 
-**Judge the clip on these only:** Do I believe it? Is it the same person and place? Did the story beat land? Is every line said by the right mouth? A flaw nobody would notice on a phone at full speed is not a flaw.
+**Check every take.** Transcribe the audio and run `scripts/check_dialogue.py` against approved lines. Listen back to discrepancies, names, numbers and negatives. Verify the right mouth speaks. Repair speech before reshooting. Do I believe it? Same person and place? Did the beat land? Let invisible flaws go.
 
 Pick the hardest scene for the proof clip: two people, a line each, the key prop. Send it with the price of the rest for approval 3.
 
@@ -127,12 +129,14 @@ Join the clips between choices into one file so the player crosses a seam only a
 
 ## The cold viewer
 
-You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only the finished paths, with sound. No bible, no intentions, no scores. Ask:
+After the script and again after the cut, start one fresh viewer agent per review. Give only the script or finished paths with sound, in stages. Record answers before revealing more. Test comprehension, never predict views.
 
-1. Who is this and what do they want?
-2. What did you think would happen next, and when did you stop caring?
-3. What were you choosing between, and did it matter?
-4. What looked or sounded wrong?
+1. First three seconds. What’s happening? What do you expect?
+2. Pause at the choice. Who wants what? What would you do and what do you fear?
+3. Show the chosen consequence. Did it keep the button’s promise? What changed?
+4. Finish. What surprised you? When did you lose interest? Why try another path? What looked or sounded wrong?
+
+Then cover remaining paths, keeping first impressions separate from replay. Fix confusion before script approval.
 
 **Before sending a preview**, have that independent viewer watch and hear every finished path, then check continuity and report the branch, time and visible or audible issue. Log coverage and unresolved doubts. Samples and technical checks alone cannot clear a cut. If full playback is unavailable, report the gap and hold sign-off. Fix confusing or distracting errors and have the viewer recheck affected paths. The user decides matters of taste.
 
