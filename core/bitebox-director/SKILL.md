@@ -27,28 +27,27 @@ If the style is still open, settle it before the script: run one short scene in 
 
 ## 1. Script
 
-Write the story before thinking about shots, and get the user's yes on a synopsis before writing any scene.
+**Write for one viewing at a middle-school comprehension level (grades 6–8).** Use familiar words and clear actions. Keep each character’s age and voice. Leave viewers wondering what happens next. They should already understand what just happened.
 
-**The synopsis** is plain prose the user can follow in one read: where we are and why everyone is there, what happens on each path, how it ends. Then a table with a row per character: who they are, what they want, what they know when the story starts. Explain every hidden fact here, since a script hides them. Then check each thing a character does against their row. If someone who knows what they know and wants what they want would not do it, the story is broken: fix the story, since dialogue cannot cover it. A fact the viewer needs has to be on screen, never only in the notes.
+Before scenes or shots, get approval on a plain synopsis covering the setting, hidden facts and every ending. For each character, list their goal and what they know at the start. Check their decisions against that list. Put needed facts on screen.
 
-**What makes it grip:**
-
-Someone wants something badly, and something is in the way, on screen, now. Then:
+**Protect the hook.** Write down why the idea was picked, who believes what and when the truth lands. If the reason is inferred, say so in your notes. Check every revision against it, including the title, menu and button labels. Preserve the discovery for the character and viewer who should share it.
 
 - **Frame one:** start inside trouble a stranger can read on mute. By three seconds give them a question or suspicion. For a reversal, plant a visible clue early that rewards a second watch.
 - **By 15 seconds:** a stranger can say who this is and what they want. Show any unfamiliar rule at work before the viewer needs it. If a loophole needs another rule, simplify the premise.
 - **Every 10 seconds or so:** something changes. A fact comes out, someone arrives, the price goes up.
 - **Ending:** pay off the choice. A small gesture can finish the scene. Leave a question open when it comes naturally.
 
-**Find the moment that hurt.** What happened, who missed it, what does the character wish they had done? Give us one detail the other person can respond to. “I saved you the aisle seat. I thought you’d come in late.”
+Default to 60–120 seconds per path, two or three key people and two or three places. Allow more time to introduce a new world.
 
-Default shape: 60 to 120 seconds per path, two or three people on screen who matter, two or three places. A first episode can run longer when it has a world to set up.
+**Before approval, check every path:**
 
-**Dialogue.** Read each path aloud. Would someone this age say this to this person, right now? Let the last thing they saw or heard change their reply. Cut tidy speeches, strings of clipped punchlines and vague lines that need a note to explain them. A character can hide a feeling. The viewer still needs to follow what happened.
+1. **Would they say it?** Read the exchange aloud. Does each reply respond to what this person just saw or heard? Cut canned banter, clipped summaries and speeches explaining feelings. Earn emotion with a specific event. “I saved you the aisle seat. I thought you’d come in late.”
+2. **Can a stranger follow it once?** Name the person or object when “it” or “that” could mean two things. Show the cause before asking the audience to understand the effect. If someone lowers a camera, show where it points. Simplify the action before inventing a rule or adding dialogue.
+3. **Would they do it?** Act it out. Who reaches first, with which free hand? Can they see, hear and reach what they react to? A nervous passenger takes a friend’s hand before answering “Ready?” The gesture earns the answer.
+4. **Is the original promise still there?** Compare both endings with the selected pitch. Keep the setup, surprise and emotional payoff. Let people own their decisions.
 
-**Act it out.** Who reaches first? What are they holding? Can they see or hear the cue? Try the natural action before adding a line. A nervous passenger takes a friend’s hand before answering “Ready?” Now “Yes” means something. Fix confusing behavior in the scene itself.
-
-**The choice.** Let each person own their decisions. Give the viewer two things their character might genuinely do next. Before the buttons appear, can a stranger explain why both are possible and what each risks?
+**The choice**
 
 - Put it at the moment of most pressure, where the viewer already has an opinion. Usually one per episode, the first within about 25 seconds if there are several.
 - The options are different kinds of action that say something about the person ("Lie to her" / "Hand her the phone"), and both are tempting. Labels are 22 characters or fewer.
@@ -132,11 +131,11 @@ Join the clips between choices into one file so the player crosses a seam only a
 After the script and again after the cut, start one fresh viewer agent per review. Give only the script or finished paths with sound, in stages. Record answers before revealing more. Test comprehension, never predict views.
 
 1. First three seconds. What’s happening? What do you expect?
-2. Pause at the choice. Who wants what? What would you do and what do you fear?
+2. Pause at the choice. In plain words, what happened and why? Who wants what? What would each button do? Which would you choose and what might it cost?
 3. Show the chosen consequence. Did it keep the button’s promise? What changed?
 4. Finish. What surprised you? When did you lose interest? Why try another path? What looked or sounded wrong?
 
-Cover the other paths separately. Ask which exact line felt written or which movement was hard to picture. Fix the cause, then reread the exchange and both consequences before script approval.
+Keep first impressions separate from replay. Record the first confusing line or action and what the viewer had to guess. Ask what they actually saw or heard. Never supply the missing explanation or count a plausible guess as understanding. Keep deliberate mysteries. Fix any missing cause, unclear movement or unnatural line in the script. Recheck the affected moment and both consequences. A readability score alone cannot clear a script.
 
 **Before sending a preview**, have that independent viewer watch and hear every finished path, then check continuity and report the branch, time and visible or audible issue. Log coverage and unresolved doubts. Samples and technical checks alone cannot clear a cut. If full playback is unavailable, report the gap and hold sign-off. Fix confusing or distracting errors and have the viewer recheck affected paths. The user decides matters of taste.
 
