@@ -18,7 +18,7 @@ The user signs off three times. Work freely between them, and never spend credit
 | | The user sees | They are deciding |
 |---|---|---|
 | 1. Script | First the synopsis. Once they say yes to it, the whole script, every path | Is this a story worth making? |
-| 2. Reference sheets | One sheet per character, setting and key object, in the chosen style, plus a voice sample for each main speaker | Is this the world? |
+| 2. Reference sheets | Script breakdown, reusable identities, shot-specific wardrobe, sets, props and voices | Is this the world? |
 | 3. Muse Video 2 | One finished proof clip from the hardest scene, plus the quoted price of the rest | Do we shoot it? |
 
 After the third yes, make the whole piece without stopping, then send the playable preview. Publishing is always the user's click.
@@ -61,7 +61,7 @@ After the synopsis is approved, write the script as scenes: place, who, what hap
 
 **Cast first, in words.** Before making any sheet, tell the user each lead's age, look and background, and why, in a line or two each. Vertical drama leads are usually in their 20s to early 30s and striking to look at; go another way only when the story or the user asks for it. Say which choices are taste and which have evidence.
 
-Make sheets only for what comes back in more than one clip. One-off people and places can stay as words.
+**Break down the approved script before making art.** For every shot and branch record what starts in view, what changes on camera, what must stay hidden and what carries into the next shot. Derive the reference list from that breakdown. Make a clean identity base and only the variants the action requires, even for a single crucial reveal. See the [cape example](references/generation-failure-playbook.md#choosing-references).
 
 - **Character:** on one plain sheet show front, three-quarter, side, back and face close-up per outfit. Give leads distinctive silhouettes or contrasting wardrobe colors where appropriate. Add two expressions for demanding performances and hand or accessory details when the plot needs them.
 - **Setting:** the empty place, wide, in its story light, and a second angle if we shoot both ways. For a place we use a lot, generate a slow silent look around it and pull stills from that.
@@ -83,7 +83,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 > [Style line.] The scene takes place in the hotel elevator from @Image2. Mara from @Image1 runs in and jabs the button. The doors are nearly shut when a wet hand slides between them. They open on an old doorman holding her raincoat. He says quietly, "You already went up." She looks at her own sleeve, then back at him, and the smile goes. Rain outside, elevator hum, no music.
 
 - **Style line first**, the same words in every clip of the piece.
-- **Name each reference once by its job** ("Mara from @Image1"), then use the name. Attach the same sheets to every clip that needs them. As few as the scene needs.
+- **Name each reference once by its job** ("Mara from @Image1"), then use the name. Inspect every attached image together against this shot. Exclude conflicting outfits, props, backgrounds and future reveals. Use the fewest compatible images.
 - **Dialogue in quotes with the speaker named**, one person talking at a time. Say how it is said ("quietly", "almost laughing"). If nobody talks, write "No one speaks."
 - **Keep each voice recognizable.** Save one approved sample and its voice ID per principal. Generate speech in the scene with that sample wherever supported ("Ines from @Image1 speaks with the voice of @Audio1"). Describe delivery and leave voice quality to the sample. Listen against both the sample and the neighboring clips. If the voice drifts, keep the original track and try converting only the affected speech to the approved voice before reshooting. Check timing and room sound before using the repair.
 - **Say "no music"** and add score in the edit, so it runs across cuts.
@@ -97,7 +97,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 
 **Settings that catch people out**
 - Set `aspect_ratio` to 9:16 yourself. Output is 720p, 4 to 30 seconds, always with sound.
-- **Continue an action** from the last clean frame of the approved take. Check hands, props, gaze and movement before using it as the next first frame. For a new angle, location or time, return to the original cast and location references. First frames and reference images currently exclude each other. If first-frame mode cannot take voice samples, use a silent action insert under existing sound or cut to a referenced speaker.
+- **Continue an action** from the last clean frame of the approved take. Check hands, props, gaze and movement before using it as the next first frame. For a new angle, location or time, select cast and location variants for the new shot’s starting state. First frames and reference images currently exclude each other. If first-frame mode cannot take voice samples, use a silent action insert under existing sound or cut to a referenced speaker.
 - **Share the opening.** Shoot and approve it once through the choice. Start every consequence from that same physical state, with matching positions, clothing, props and light. Generate only what differs. Extending video also bills the input seconds.
 - Keep faces and key action out of the bottom quarter, where the choice buttons sit.
 
@@ -120,7 +120,7 @@ Assemble on Bitebox with the live tools (`workspace_context` first). Trim every 
 
 Join the clips between choices into one file so the player crosses a seam only at a choice. A short silent insert over the original sound can repair a missing action.
 
-**Continuity before picture lock.** Watch every exchange muted through the choice and into each ending. Use the two-shot to place people, props and exits. Match screen side, distance, gaze height, target and timing on the reverse. Keep deliberate looks away. Track faces, clothing and background roles across cuts. Step through physical contact and reveals to catch broken anatomy, hands passing through objects or impossible motion. Check the frames on both sides of every edit for flashes, duplicates and missing action.
+**Continuity before picture lock.** Compare the actual opening, change and closing frames to the script breakdown, including visible copies and who holds each item. Reject a bad frame before it seeds another shot. Watch every exchange muted through the choice and into each ending. Use the two-shot to place people, props and exits. Match screen side, distance, gaze height, target and timing on the reverse. Keep deliberate looks away. Track faces, clothing and background roles across cuts. Step through physical contact and reveals to catch broken anatomy, hands passing through objects or impossible motion. Check the frames on both sides of every edit for flashes, duplicates and missing action.
 
 **Keep the room audible.** Carry one quiet ambience per location through cuts and across branches. Preserve pauses, intentional effects and recurring sounds. Listen for changes in background level, vocal distance and loudness.
 
