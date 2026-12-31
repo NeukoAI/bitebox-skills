@@ -26,6 +26,26 @@ def check(plan):
         ):
             raise ValueError(f"{field} must map names to nonempty strings")
 
+    if not isinstance(plan.get("beat"), str) or not plan["beat"].strip():
+        issues.append("missing script beat")
+    if not isinstance(plan.get("ending"), dict) or plan["opening"].keys() != plan["ending"].keys():
+        issues.append("track the same items at opening and ending")
+    visible = plan.get("visible")
+    inventory = plan.get("image_contents")
+    if not isinstance(visible, list) or not isinstance(inventory, dict):
+        issues.append("missing shot visibility or image inventory")
+    else:
+        for tag, asset in plan["attachments"].items():
+            if not tag.startswith("@Image"):
+                continue
+            facts = inventory.get(asset)
+            if not isinstance(facts, list) or not facts:
+                issues.append(f"{tag}: inspect {asset} before use")
+                continue
+            for fact in facts:
+                if not isinstance(fact, str) or not fact.strip() or fact not in visible:
+                    issues.append(f"{tag}: {asset} conflicts with shot: {fact}")
+
     refs = set(re.findall(r"@\w+", prompt))
     for tag in sorted(refs | plan["attachments"].keys() | plan["approved_refs"].keys()):
         if tag not in refs or tag not in plan["attachments"] or (

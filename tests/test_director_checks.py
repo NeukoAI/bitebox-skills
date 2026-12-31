@@ -60,6 +60,18 @@ class DirectorChecks(unittest.TestCase):
         self.check(2, "invalid")
         self.check(2, "invalid", "")
 
+    def test_approved_image_wrong_beat(self):
+        self.plan["image_contents"]["door-v1"].append("second key in doorman hand")
+        self.check(1, "conflicts with shot")
+
+    def test_uninspected(self):
+        del self.plan["image_contents"]["mara-v2"]
+        self.check(1, "inspect mara-v2")
+
+    def test_missing_ending(self):
+        del self.plan["ending"]["key"]
+        self.check(1, "track the same items")
+
 
 if __name__ == "__main__":
     unittest.main()
