@@ -35,26 +35,26 @@ Write the story before thinking about shots, and get the user's yes on a synopsi
 
 Someone wants something badly, and something is in the way, on screen, now. Then:
 
-- **First 3 seconds:** start in the middle of trouble, on an image or a line that makes the viewer ask a question. No establishing shots, no introductions.
-- **By 15 seconds:** a stranger can say who this is and what they want. If the world has a strange rule, say it in one blunt sentence.
+- **Frame one:** start inside trouble a stranger can read on mute. By three seconds give them a question or suspicion. For a reversal, plant a visible clue early that rewards a second watch.
+- **By 15 seconds:** a stranger can say who this is and what they want. Show any unfamiliar rule at work before the viewer needs it. If a loophole needs another rule, simplify the premise.
 - **Every 10 seconds or so:** something changes. A fact comes out, someone arrives, the price goes up.
-- **Last line:** opens a new question. An arrival, a reveal, or a decision cut off before we see it land.
+- **Ending:** pay off the choice. A small gesture can finish the scene. Leave a question open when it comes naturally.
 
-Show the problem as an event. "She changes the sheets at 3 a.m." beats "I have night sweats."
+**Find the moment that hurt.** What happened, who missed it, what does the character wish they had done? Give us one detail the other person can respond to. “I saved you the aisle seat. I thought you’d come in late.”
 
 Default shape: 60 to 120 seconds per path, two or three people on screen who matter, two or three places. A first episode can run longer when it has a world to set up.
 
-**Dialogue.** Keep the scene moving. Let people take different amounts of time to say what they mean. What does each person want from the other, and what would they hate to admit? Let a word, a look or a misunderstanding change what comes next. People with a history can leave things unsaid. Give the viewer enough to follow the choice.
+**Dialogue.** Read each path aloud. Would someone this age say this to this person, right now? Let the last thing they saw or heard change their reply. Cut tidy speeches, strings of clipped punchlines and vague lines that need a note to explain them. A character can hide a feeling. The viewer still needs to follow what happened.
 
-**Read the whole exchange aloud.** Listen for places where everyone falls into the same rhythm or a reply could have been written before the other person spoke. Let each character sound like themselves, even when they speak differently in private. Keep a stumble or a correction when it reveals something. If a path runs long, cut repeated information first.
+**Act it out.** Who reaches first? What are they holding? Can they see or hear the cue? Try the natural action before adding a line. A nervous passenger takes a friend’s hand before answering “Ready?” Now “Yes” means something. Fix confusing behavior in the scene itself.
 
-**The choice.** This is what Bitebox has that a linear show does not, and it is where most interactive shows let people down: the paths rejoin in seconds and nothing was different.
+**The choice.** Let each person own their decisions. Give the viewer two things their character might genuinely do next. Before the buttons appear, can a stranger explain why both are possible and what each risks?
 
 - Put it at the moment of most pressure, where the viewer already has an opinion. Usually one per episode, the first within about 25 seconds if there are several.
 - The options are different kinds of action that say something about the person ("Lie to her" / "Hand her the phone"), and both are tempting. Labels are 22 characters or fewer.
 - The next shot delivers exactly what the button promised.
 - Paths can rejoin to save money, but something the viewer can see stays changed: who trusts whom, who is hurt, what is known, what is in her hand. Write that down as the *mark* the choice leaves, and show it again after the rejoin.
-- The threat keeps moving while the choice is open.
+- Keep the moment alive while the viewer decides. Someone waiting for an answer can be enough.
 
 After the synopsis is approved, write the script as scenes: place, who, what happens, what is said, the mark carried in. Then get the cold viewer's read, fix what confused them, and send it for approval 1.
 
@@ -64,12 +64,12 @@ After the synopsis is approved, write the script as scenes: place, who, what hap
 
 Make sheets only for what comes back in more than one clip. One-off people and places can stay as words.
 
-- **Character:** one image, plain background, same person from the front, three-quarter, side and back, plus a face close-up, in the outfit they wear. Give them one or two things you could spot from across a room. A second outfit is a second sheet.
+- **Character:** on one plain sheet show front, three-quarter, side, back and face close-up per outfit. Give leads distinctive silhouettes or contrasting wardrobe colors where appropriate. Add two expressions for demanding performances and hand or accessory details when the plot needs them.
 - **Setting:** the empty place, wide, in its story light, and a second angle if we shoot both ways. For a place we use a lot, generate a slow silent look around it and pull stills from that.
 - **Voice:** one clean 10 to 12 second sample per character who speaks in more than one clip, made with a text-to-speech tile, in character but with none of the script's lines. Offer two options each and let the user pick by ear.
 - **Object:** only if the plot turns on it. Front, side, back, and someone's hand for scale.
 
-Every sheet is made in the final style, since the model copies the style of what it is shown. It also copies mistakes: one grey hair on the sheet is grey hair in every shot. Look at each at full size before showing it. Rough and right beats polished and wrong.
+Make sheets in the final style. Check faces, clothing and details across views at full size. Tell the model to use character sheets for appearance and the setting for background and light.
 
 Everything is original: no real people, brands or existing shows, in sheets or prompts.
 
@@ -77,7 +77,9 @@ Everything is original: no real people, brands or existing shows, in sheets or p
 
 Read the live tile with `generate_models` first and quote every run with `generate_quote`. If the platform disagrees with this file, the platform wins; fix this file.
 
-**How to write a clip.** One paragraph a crew could shoot from, about 100 words, more only if it holds several shots:
+**Before each paid run**, follow the [playbook](references/generation-failure-playbook.md). Track critical props per branch. Run `scripts/check_prompt.py` on the clip plan, resolve flags and check the action against the approved story.
+
+**Write one shootable paragraph**, about 100 words unless it holds several shots.
 
 > [Style line.] The scene takes place in the hotel elevator from @Image2. Mara from @Image1 runs in and jabs the button. The doors are nearly shut when a wet hand slides between them. They open on an old doorman holding her raincoat. He says quietly, "You already went up." She looks at her own sleeve, then back at him, and the smile goes. Rain outside, elevator hum, no music.
 
@@ -109,7 +111,7 @@ Read the live tile with `generate_models` first and quote every run with `genera
 
 **Retakes.** If a new take is needed, try the same prompt once. If two takes miss the same way, simplify the prompt or sheet and change one thing. If three miss, revisit the scene. Keep the approved story intact.
 
-**Judge the clip on these only:** Do I believe it? Is it the same person and place? Did the story beat land? Is every line said by the right mouth? A flaw nobody would notice on a phone at full speed is not a flaw.
+**Check every take.** Transcribe the audio and run `scripts/check_dialogue.py` against approved lines. Listen back to discrepancies, names, numbers and negatives. Verify the right mouth speaks. Repair speech before reshooting. Do I believe it? Same person and place? Did the beat land? Let invisible flaws go.
 
 Pick the hardest scene for the proof clip: two people, a line each, the key prop. Send it with the price of the rest for approval 3.
 
@@ -127,12 +129,14 @@ Join the clips between choices into one file so the player crosses a seam only a
 
 ## The cold viewer
 
-You know the story, so you cannot tell whether it is clear. Twice per piece, after the script and after the cut, start one fresh agent. Give it only the script, or only the finished paths, with sound. No bible, no intentions, no scores. Ask:
+After the script and again after the cut, start one fresh viewer agent per review. Give only the script or finished paths with sound, in stages. Record answers before revealing more. Test comprehension, never predict views.
 
-1. Who is this and what do they want?
-2. What did you think would happen next, and when did you stop caring?
-3. What were you choosing between, and did it matter?
-4. What looked or sounded wrong?
+1. First three seconds. What’s happening? What do you expect?
+2. Pause at the choice. Who wants what? What would you do and what do you fear?
+3. Show the chosen consequence. Did it keep the button’s promise? What changed?
+4. Finish. What surprised you? When did you lose interest? Why try another path? What looked or sounded wrong?
+
+Cover the other paths separately. Ask which exact line felt written or which movement was hard to picture. Fix the cause, then reread the exchange and both consequences before script approval.
 
 **Before sending a preview**, have that independent viewer watch and hear every finished path, then check continuity and report the branch, time and visible or audible issue. Log coverage and unresolved doubts. Samples and technical checks alone cannot clear a cut. If full playback is unavailable, report the gap and hold sign-off. Fix confusing or distracting errors and have the viewer recheck affected paths. The user decides matters of taste.
 
