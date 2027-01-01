@@ -106,6 +106,8 @@ Read the live tile with `generate_models` first and quote every run with `genera
 - Weak: fast bodies in contact, one clip that hops between many places, small background text, a prop left alone for a while. Imply the hit, cut around it, or pick another moment.
 - A painted or drawn look can slide into photorealism. State the medium first and plainly ("hand-drawn 2D animation"), leave out the word "cinematic", and use references in that style.
 
+**Storage.** [Check local playback and plan uploads](references/storage.md) before cloud review. Reuse verified media by hash, upload each changed clip once and budget for saved panel renders.
+
 **Production economy.** Before generating, check what you can reuse, trim, reframe or cover with an insert. Shoot a complete exchange together when the model can carry the performances. Preserve good parts of imperfect takes and repair the smallest distracting flaw first. Spend more when viewers will notice the improvement.
 
 **Retakes.** If a new take is needed, try the same prompt once. If two takes miss the same way, simplify the prompt or sheet and change one thing. If three miss, revisit the scene. Keep the approved story intact.
